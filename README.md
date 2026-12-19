@@ -2,10 +2,11 @@
 
 A Go repository with four independent modules and **no root `go.mod`**:
 
-- `auth/` — one level down
-- `billing/` — one level down
-- `services/api/` — two levels down
-- `services/worker/` — two levels down
+- `auth/`
+- `billing/`
+- `api/`
+- `worker/`
 
-There is no single root module, so `go test ./...` at the root fails and no coverage
-file reaches Sonar (the dashboard shows 0.0%).
+Each folder is one level down and has its own `go.mod`. There is no single root module,
+so `go test ./...` at the root finds nothing to test and no coverage file reaches Sonar
+(the dashboard shows 0.0%).
