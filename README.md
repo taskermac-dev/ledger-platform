@@ -1,4 +1,4 @@
-# demo-go-nested-modules
+# ledger-platform
 
 A Go repository with four independent modules and **no root `go.mod`**:
 

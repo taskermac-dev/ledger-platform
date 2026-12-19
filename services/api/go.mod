@@ -1,3 +1,3 @@
-module github.com/taskermac-dev/demo-go-nested-modules/services/api
+module github.com/taskermac-dev/ledger-platform/services/api
 
 go 1.27

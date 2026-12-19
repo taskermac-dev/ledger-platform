@@ -1,3 +1,3 @@
-module github.com/taskermac-dev/demo-go-nested-modules/auth
+module github.com/taskermac-dev/ledger-platform/auth
 
 go 1.27

@@ -1,3 +1,3 @@
-module github.com/taskermac-dev/demo-go-nested-modules/billing
+module github.com/taskermac-dev/ledger-platform/billing
 
 go 1.27
